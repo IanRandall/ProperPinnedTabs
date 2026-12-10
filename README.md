@@ -55,7 +55,7 @@ No popup, options page, or cross-device sync.
 
 ## Tests
 
-Requires Node 18+ (uses the built-in test runner; no install step).
+Requires Node 22+ (CI runs 22; the test script passes a glob pattern to `node --test`, which Node supports from v22 on). Uses the built-in test runner; no install step.
 
 ```bash
 npm test
